@@ -1,0 +1,13 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #fef3c7; }
+header { background: #78350f; color: white; padding: 20px; }
+.menu { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; padding: 30px; }
+.m { background: white; padding: 25px; border-radius: 15px; text-align: center; }
+h3 { margin-bottom: 10px; }
+p { color: #d97706; font-weight: bold; }
+.gifts { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; padding: 30px; }
+.g { background: white; padding: 30px; border-radius: 15px; text-align: center; }
+i { font-size: 40px; color: #ec4899; margin-bottom: 15px; }
+.flowers { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; padding: 30px; }
+.f { background: white; padding: 15px; border-radius: 15px; text-align: center; }
+img { width: 100%; height: 130px; object-fit: cover; }
